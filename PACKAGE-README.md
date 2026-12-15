@@ -1,5 +1,9 @@
 # Byta
 
+> **Byta 已弃用（2026-12）。** OpenGL 规范已停止演进（4.6 是最终版本），继续维护一层 C 绑定意义不大。
+> 后继项目 **[FeatherRender](https://github.com/Hub-code-develop/FeatherRender)** 用**纯 C#** 从头实现 OpenGL 本身——不依赖 Mesa、不依赖任何原生库。
+> 新项目请直接使用 FeatherRender；本仓库仅作为历史参考存档，不再接受新功能与修复。
+
 现代、零分配开销的 .NET OpenGL 封装，带可插拔的 GL 实现。
 
 ```csharp

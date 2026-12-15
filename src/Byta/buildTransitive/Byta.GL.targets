@@ -1,5 +1,10 @@
 <Project>
 
+  <!-- 弃用警告：引用本包的项目每次构建都会看到 BYTA001。 -->
+  <Target Name="BytaDeprecatedWarning" BeforeTargets="BeforeBuild" Condition="'$(BytaSuppressDeprecationWarning)' != 'true'">
+    <Warning Code="BYTA001" Text="Byta 已弃用（2026-12）：OpenGL 已停止演进，Byta 不再维护。请迁移到 FeatherRender（纯 C# 实现的 OpenGL）：https://github.com/Hub-code-develop/FeatherRender" />
+  </Target>
+
   <!--
     让内置原生实现真正落到使用方的输出目录。
 

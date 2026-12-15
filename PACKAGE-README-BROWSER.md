@@ -1,5 +1,9 @@
 # Byta.Browser
 
+> **Byta 已弃用（2026-12）。** OpenGL 规范已停止演进（4.6 是最终版本），继续维护一层 C 绑定意义不大。
+> 后继项目 **[FeatherRender](https://github.com/Hub-code-develop/FeatherRender)** 用**纯 C#** 从头实现 OpenGL 本身——不依赖 Mesa、不依赖任何原生库。
+> 新项目请直接使用 FeatherRender；本仓库仅作为历史参考存档，不再接受新功能与修复。
+
 把 **Byta 的同一套 API** 转发给浏览器的 **WebGL2**。不需要 OpenGL 驱动、不需要 Chromium 的
 额外配置 —— 任何有浏览器的平台（Windows / macOS / Linux）都能渲染。
 
